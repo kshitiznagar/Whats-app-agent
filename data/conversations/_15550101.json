@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "role": "user",
+    "content": "Hey! Can you reply briefly confirming tomorrow's 10am sync?",
+    "attachment_path": "",
+    "attachment_type": "",
+    "intent": "document_qa",
+    "created_at": "2026-12-05T13:14:06.618323+00:00"
+  }
+]

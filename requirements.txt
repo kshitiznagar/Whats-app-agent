@@ -1,0 +1,19 @@
+# Phase 1 — Local LLM setup
+torch>=2.2.0
+transformers>=4.45.0,<5.0.0
+accelerate>=0.30.0
+safetensors>=0.4.0
+
+# Phase 2 & 5 — RAG, embeddings, PDF & image understanding
+numpy>=1.26.0
+pypdf>=4.0.0
+pillow>=10.0.0
+
+# Phase 3 & 6 — WhatsApp webhook API & Dashboard server
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+httpx>=0.27.0
+
+# Testing
+pytest>=8.0.0
